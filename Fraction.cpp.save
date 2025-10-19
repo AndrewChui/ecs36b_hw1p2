@@ -1,0 +1,15 @@
+#include "Fraction.h"
+#include <iostream>
+#include <stdexcept>
+using namespace std;
+
+int main() {
+    // Section 1: Constructors
+	Fraction(void) //default constructor
+    // Section 2: Arithmetic (+, -, *, /)
+    // Section 3: Unary minus
+    // Section 4: Assignment
+    // Section 5: Exception (zero denominator)
+    // Section 6: Output formatting
+    return 0;
+}
