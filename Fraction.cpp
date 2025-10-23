@@ -142,7 +142,7 @@ const Fraction operator-(const Fraction &a, const Fraction &b) // takes two frac
 	// final_fraction.num = a.getNum() * b.getDen() - b.getNum() * a.getDen();
 	// final_fraction.denom = a.getDen() * b.getNum();
 	int final_num = a.getNum() * b.getDen() - b.getNum() * a.getDen();
-	int final_denom = a.getDen() * b.getNum();
+	int final_denom = a.getDen() * b.getDen();
 	// // return it in reduced form using GCD
 	// int g = gcd(final_num, final_denom);
 	// final_num /= g;
@@ -238,8 +238,14 @@ const Fraction operator/(const Fraction &a, const Fraction &b)
 using namespace std;
 
 ostream &operator<<(ostream &os, const Fraction &x)
-{
+{	//whole number just whole number 
+	if(x.denom == 1){
+		os << x.num;
+	}
+	else{
 	// Print like "3/4"
 	os << x.num << "/" << x.denom;
+	}
 	return os; // Always return os for chaining (cout << a << b)
+	
 }
